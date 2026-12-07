@@ -14,6 +14,8 @@
     <!-- Les modules seront ajoutés ici au fur et à mesure de leur création -->
     <modules>
         <module>discovery-service</module>
+        <module>beneficiary-service</module>
+        <module>transfer-service</module>
     </modules>
 
     <properties>
