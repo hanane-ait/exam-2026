@@ -1,0 +1,4 @@
+
+app:
+  config:
+    message: "Configuration centralisee depuis Config Server"
